@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Dashboard | Smart Insight</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 15px;
+    width: 450px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+h2 {
+    text-align: center;
+}
+
+.info {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 25px;
+}
+
+.highlight {
+    color: #60a5fa;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #dc2626;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2>Smart Insight Dashboard</h2>
+
+    <div class="info">
+        Welcome to your AI-powered system 🚀<br><br>
+
+        Username: <span class="highlight">ali</span><br>
+        Status: <span class="highlight">Young Professional 💼</span><br>
+        System: <span class="highlight">Django AI Backend</span><br>
+    </div>
+
+    <button onclick="window.location.href='/api/login-page/'">
+        Logout
+    </button>
+
+</div>
+
+</body>
+
+</html>
